@@ -12,4 +12,4 @@ Copy AssetScanner.lua into the Roblox Studio
 Command Bar and run it.
 
 ## Project Status
-Early development. Testing pending.
+Early development. Initial test passed in Roblox Studio. Further testing pending.
